@@ -10,7 +10,7 @@ async function files(){
   for(const h of heroes){
     const card=line(roster,'details','')
     card.open=h.name==='Warden'
-    line(card,'summary',`${h.name} · ${h.role} / ${h.name==='Warden'?'Windows preview':h.status}`)
+    line(card,'summary',`${h.name} · ${h.role} / ${['Warden','Medic'].includes(h.name)?'Windows preview':h.status}`)
     line(card,'p',`${h.weapon} · ${h.stats.hp} HP · ${h.stats.stamina} stamina · ${h.stats.damage} damage · ${h.stats.range} m`)
     for(const key of ['passive','ability','spell','ultimate']){
       const skill=h[key]
