@@ -23,6 +23,9 @@ function search(){
   const term=query.value.trim().toLowerCase()
   results.replaceChildren();results.hidden=!term
   if(!term)return
+  if('the last train first mission map minimap ammunition ammo weapons loot backpack inventory vendor vending machines noise hearing stealth aggressive patrols skills awareness upgrades progression'.includes(term)){
+    line(results,'a','The Last Train · Interactive mission plan').href='first-run.html'
+  }
   for(const node of document.querySelectorAll('section,details')){
     const title=node.querySelector('h2,summary').textContent
     const text=node.matches('#survivors,#help')?title:node.textContent
