@@ -1,0 +1,412 @@
+[
+  {
+    "name": "Warden",
+    "role": "Frontline",
+    "tactic": "Hold the station entrance and draw attacks away from the relay operator.",
+    "weapon": "Shock baton & riot shield",
+    "status": "Prototype",
+    "stats": {
+      "hp": 190,
+      "stamina": 90,
+      "damage": 23,
+      "range": 2.9,
+      "delay": 14,
+      "strikeCost": 11,
+      "dodgeCost": 29,
+      "speed": 0.85
+    },
+    "passive": {
+      "name": "Plated",
+      "effect": "Reduce incoming damage by 20%.",
+      "cd": 0,
+      "cost": 0
+    },
+    "ability": {
+      "name": "Iron Guard",
+      "effect": "Block all hits for 2s. Each block restores 12 stamina.",
+      "cd": 7,
+      "cost": 0
+    },
+    "spell": {
+      "name": "Hold the Line",
+      "effect": "Grant 45 shield for 6s to yourself and allies within 7m.",
+      "cd": 14,
+      "cost": 22
+    },
+    "ultimate": {
+      "name": "Last Bastion",
+      "effect": "Protect everyone within 9m from damage for 5s. Stun the mutant for 2s within 9m.",
+      "cd": 0,
+      "cost": 0
+    }
+  },
+  {
+    "name": "Seer",
+    "role": "Recon",
+    "tactic": "Scout the yard before crossing open ground. Scan from cover.",
+    "weapon": "Resonance rifle",
+    "status": "Prototype",
+    "stats": {
+      "hp": 85,
+      "stamina": 115,
+      "damage": 21,
+      "range": 16,
+      "delay": 13,
+      "strikeCost": 13,
+      "dodgeCost": 21,
+      "speed": 1.08
+    },
+    "passive": {
+      "name": "Far Sight",
+      "effect": "Deal 25% more weapon damage from at least 8m away.",
+      "cd": 0,
+      "cost": 0
+    },
+    "ability": {
+      "name": "Echo Sight",
+      "effect": "Mark a target within 18m for 6s. Everyone deals 25% more damage to it.",
+      "cd": 10,
+      "cost": 0
+    },
+    "spell": {
+      "name": "Afterimage",
+      "effect": "Become untargetable for 3s and recover 30 stamina. Area hits still hurt.",
+      "cd": 12,
+      "cost": 15
+    },
+    "ultimate": {
+      "name": "Event Horizon",
+      "effect": "Deal 65 damage, stun for 4s and mark for 8s within 18m.",
+      "cd": 0,
+      "cost": 0
+    }
+  },
+  {
+    "name": "Medic",
+    "role": "Support",
+    "tactic": "Keep an escape route open when approaching a wounded teammate.",
+    "weapon": "Pneumatic dart pistol",
+    "status": "Prototype",
+    "stats": {
+      "hp": 105,
+      "stamina": 110,
+      "damage": 13,
+      "range": 11,
+      "delay": 10,
+      "strikeCost": 8,
+      "dodgeCost": 23,
+      "speed": 1.03
+    },
+    "passive": {
+      "name": "Second Pulse",
+      "effect": "Recover 3 HP per second after 5s without taking damage.",
+      "cd": 0,
+      "cost": 0
+    },
+    "ability": {
+      "name": "Lifeline",
+      "effect": "Heal the most injured survivor by health percentage within 10m, including yourself, for 38 HP.",
+      "cd": 7,
+      "cost": 0
+    },
+    "spell": {
+      "name": "Borrowed Time",
+      "effect": "For 6s, each survivor within 7m can survive one lethal blow at 1 HP.",
+      "cd": 16,
+      "cost": 24
+    },
+    "ultimate": {
+      "name": "Heart of the Station",
+      "effect": "Fully heal the entire team and grant 60 shield for 8s.",
+      "cd": 0,
+      "cost": 0
+    }
+  },
+  {
+    "name": "Hunter",
+    "role": "Trapper",
+    "tactic": "Pin prey outside melee range before firing the harpoon.",
+    "weapon": "Cable harpoon",
+    "status": "Prototype",
+    "stats": {
+      "hp": 120,
+      "stamina": 125,
+      "damage": 29,
+      "range": 9,
+      "delay": 17,
+      "strikeCost": 15,
+      "dodgeCost": 20,
+      "speed": 1.05
+    },
+    "passive": {
+      "name": "Predator",
+      "effect": "Deal 35% more weapon damage against immobilized or stunned prey.",
+      "cd": 0,
+      "cost": 0
+    },
+    "ability": {
+      "name": "Steel Snare",
+      "effect": "Root the mutant within 10m for 3s. It can still attack.",
+      "cd": 9,
+      "cost": 0
+    },
+    "spell": {
+      "name": "Briar Ring",
+      "effect": "Deal 32 damage within 7m and slow pursuit by 50% for 5s.",
+      "cd": 11,
+      "cost": 24
+    },
+    "ultimate": {
+      "name": "Wild Hunt",
+      "effect": "Deal 80 damage and pin the target for 6s within 12m.",
+      "cd": 0,
+      "cost": 0
+    }
+  },
+  {
+    "name": "Blacksmith",
+    "role": "Breacher",
+    "tactic": "Wait for a missed attack before committing to a heavy swing.",
+    "weapon": "Piston hammer",
+    "status": "Locked",
+    "stats": {
+      "hp": 165,
+      "stamina": 95,
+      "damage": 47,
+      "range": 3.2,
+      "delay": 24,
+      "strikeCost": 21,
+      "dodgeCost": 31,
+      "speed": 0.88
+    },
+    "passive": {
+      "name": "Tempered",
+      "effect": "Weapon hits restore 5 stamina.",
+      "cd": 0,
+      "cost": 0
+    },
+    "ability": {
+      "name": "Armor Break",
+      "effect": "Deal 30 damage and mark the target for 4s within 4m.",
+      "cd": 8,
+      "cost": 0
+    },
+    "spell": {
+      "name": "Molten Fault",
+      "effect": "Stun for 2s and deal 40 damage within 5m.",
+      "cd": 12,
+      "cost": 28
+    },
+    "ultimate": {
+      "name": "Foundry Fall",
+      "effect": "Deal 120 damage within 6m and gain a 70 shield for 7s.",
+      "cd": 0,
+      "cost": 0
+    }
+  },
+  {
+    "name": "Shade",
+    "role": "Infiltrator",
+    "tactic": "Use cover to approach from the flank. Save stamina for the retreat.",
+    "weapon": "Twin carbon blades",
+    "status": "Locked",
+    "stats": {
+      "hp": 80,
+      "stamina": 145,
+      "damage": 15,
+      "range": 2.3,
+      "delay": 7,
+      "strikeCost": 8,
+      "dodgeCost": 15,
+      "speed": 1.18
+    },
+    "passive": {
+      "name": "Ambush",
+      "effect": "Deal double weapon damage while hidden. Landing a hit ends stealth.",
+      "cd": 0,
+      "cost": 0
+    },
+    "ability": {
+      "name": "Shadow Step",
+      "effect": "Hide for 3s and move 40% faster for 3s.",
+      "cd": 8,
+      "cost": 0
+    },
+    "spell": {
+      "name": "Blackout",
+      "effect": "Stun a target within 6m for 2s and hide for 4s.",
+      "cd": 11,
+      "cost": 20
+    },
+    "ultimate": {
+      "name": "Final Cut",
+      "effect": "Strike within 4m for 90 damage, doubled below half enemy health.",
+      "cd": 0,
+      "cost": 0
+    }
+  },
+  {
+    "name": "Ember Keeper",
+    "role": "Area control",
+    "tactic": "Keep landing hits to extend the burn.",
+    "weapon": "Pressure-fed flame lance",
+    "status": "Locked",
+    "stats": {
+      "hp": 135,
+      "stamina": 100,
+      "damage": 17,
+      "range": 6,
+      "delay": 10,
+      "strikeCost": 10,
+      "dodgeCost": 25,
+      "speed": 0.97
+    },
+    "passive": {
+      "name": "Kindling",
+      "effect": "Weapon hits extend an existing burn by 1s, up to 8s.",
+      "cd": 0,
+      "cost": 0
+    },
+    "ability": {
+      "name": "Flare Bloom",
+      "effect": "Ignite for 5s within 8m. Fire deals 8 damage each second.",
+      "cd": 8,
+      "cost": 0
+    },
+    "spell": {
+      "name": "Cinder Wake",
+      "effect": "Burn for 4s and slow for 4s within 6m.",
+      "cd": 10,
+      "cost": 20
+    },
+    "ultimate": {
+      "name": "Sunfall",
+      "effect": "Deal 75 damage within 12m and ignite for 8s.",
+      "cd": 0,
+      "cost": 0
+    }
+  },
+  {
+    "name": "Scribe",
+    "role": "Specialist",
+    "tactic": "Interrupt a windup and save Rewind for the next attack.",
+    "weapon": "Glyph staff",
+    "status": "Locked",
+    "stats": {
+      "hp": 90,
+      "stamina": 130,
+      "damage": 24,
+      "range": 13,
+      "delay": 16,
+      "strikeCost": 12,
+      "dodgeCost": 22,
+      "speed": 1
+    },
+    "passive": {
+      "name": "Still Mind",
+      "effect": "Regenerate stamina twice as fast while standing still.",
+      "cd": 0,
+      "cost": 0
+    },
+    "ability": {
+      "name": "Rune Lock",
+      "effect": "Interrupt and stun a target within 12m for 2s.",
+      "cd": 9,
+      "cost": 0
+    },
+    "spell": {
+      "name": "Rewind",
+      "effect": "Reset Rune Lock and heal yourself for 25 HP.",
+      "cd": 15,
+      "cost": 30
+    },
+    "ultimate": {
+      "name": "Blank Page",
+      "effect": "Reset all ally ability and spell cooldowns and stun the mutant within 15m for 5s.",
+      "cd": 0,
+      "cost": 0
+    }
+  },
+  {
+    "name": "Ranger",
+    "role": "Marksman",
+    "tactic": "Choose a vantage point with a clear path back to camp.",
+    "weapon": "Recurve bow",
+    "status": "Locked",
+    "stats": {
+      "hp": 95,
+      "stamina": 120,
+      "damage": 41,
+      "range": 22,
+      "delay": 23,
+      "strikeCost": 20,
+      "dodgeCost": 19,
+      "speed": 1.06
+    },
+    "passive": {
+      "name": "Steady Hand",
+      "effect": "Crouching boosts weapon damage by 30%.",
+      "cd": 0,
+      "cost": 0
+    },
+    "ability": {
+      "name": "True Aim",
+      "effect": "Your next weapon hit within 5s deals double damage.",
+      "cd": 9,
+      "cost": 0
+    },
+    "spell": {
+      "name": "Wind Thread",
+      "effect": "Move 40% faster and gain 30 shield for 5s.",
+      "cd": 12,
+      "cost": 18
+    },
+    "ultimate": {
+      "name": "Skyfall",
+      "effect": "Deal 135 damage and slow for 5s within 24m.",
+      "cd": 0,
+      "cost": 0
+    }
+  },
+  {
+    "name": "Weaver",
+    "role": "Disruptor",
+    "tactic": "Mark the mutant to recover health while attacking.",
+    "weapon": "Twin arc gauntlets",
+    "status": "Locked",
+    "stats": {
+      "hp": 110,
+      "stamina": 135,
+      "damage": 18,
+      "range": 8,
+      "delay": 11,
+      "strikeCost": 10,
+      "dodgeCost": 22,
+      "speed": 1.04
+    },
+    "passive": {
+      "name": "Feedback",
+      "effect": "Weapon hits against marked enemies heal you for 5 HP.",
+      "cd": 0,
+      "cost": 0
+    },
+    "ability": {
+      "name": "Arc Link",
+      "effect": "Mark for 5s within 10m and gain 20 shield for 5s.",
+      "cd": 9,
+      "cost": 0
+    },
+    "spell": {
+      "name": "Cross Circuit",
+      "effect": "Deal 25 damage within 9m and heal allies within 6m, including yourself, for 20 HP.",
+      "cd": 12,
+      "cost": 25
+    },
+    "ultimate": {
+      "name": "Living Grid",
+      "effect": "Give the team full stamina and 50 shield for 8s. Deal 55 damage within 12m.",
+      "cd": 0,
+      "cost": 0
+    }
+  }
+]
