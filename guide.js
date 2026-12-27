@@ -23,6 +23,7 @@ function search(){
   const term=query.value.trim().toLowerCase()
   results.replaceChildren();results.hidden=!term
   if(!term)return
+  if('base deploy extraction exfil salt district outpost stash'.includes(term))line(results,'a','Base and deployments').href='#district'
   if('the last train first mission map minimap ammunition ammo weapons loot backpack inventory vendor vending machines noise hearing stealth aggressive patrols skills awareness upgrades progression'.includes(term)){
     line(results,'a','The Last Train · Interactive mission plan').href='first-run.html'
   }
